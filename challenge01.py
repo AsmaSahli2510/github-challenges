@@ -1,0 +1,6 @@
+# Challenge 01 - Palindrome checker
+
+def is_palindrome(word):
+    return word == word[::-1]
+
+print(is_palindrome("radar"))
